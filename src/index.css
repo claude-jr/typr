@@ -5,9 +5,26 @@
   --font-sans: "Geist";
 }
 
+:root {
+  letter-spacing: 0.15px;
+}
+
 @layer components {
   p{
     margin: 10px 0;
+  }
+  ul {
+    list-style-type: disc;
+    margin: 15px 0;
+    margin-left: 40px;
+  }
+  ol {
+    margin-top: 15px;
+    list-style-type: decimal;
+    margin-left: 40px;
+  }
+  ul li:not(:first-of-type), ol li:not(:first-of-type) {
+    margin: -10px 0 0 0;
   }
 }
 
