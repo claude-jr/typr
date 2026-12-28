@@ -1,7 +1,20 @@
+@import url("/assets/fonts/fonts.css");
 @import "tailwindcss";
 
-* {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
+@theme {
+  --font-sans: "Geist";
+}
+
+@layer components {
+  p{
+    margin: 10px 0;
+  }
+}
+
+.ProseMirror-focused {
+  outline: none;
+}
+
+html, body {
+  font-family: var(--font-sans);
 }

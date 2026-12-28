@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("./PlusJakartaSans.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("./PlusJakartaSans-Italic.ttf") format("truetype");
+  font-display: swap;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./Geist.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("./Geist-Italic.ttf") format("truetype");
+  font-display: swap;
+  font-style: italic;
+}

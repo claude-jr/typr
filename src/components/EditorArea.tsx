@@ -1,11 +1,14 @@
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import { EditorContent, useEditor } from "@tiptap/react";
+import StarterKit from "@tiptap/starter-kit";
 
 export default function EditorArea() {
   const editor = useEditor({
     extensions: [StarterKit],
-    content: '<p>Hello World!</p>',
-  })
+    content: `<p>Hello World!</p>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, sed vero? Quibusdam earum, voluptatum recusandae ut alias facere beatae dolorum sequi totam numquam obcaecati laudantium repellat eius accusantium officia ea.
+              </p>`,
+  });
 
-  return <EditorContent editor={editor} />
+  return <EditorContent className="text-xl" editor={editor} spellCheck={false} />;
 }
